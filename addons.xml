@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="repository.reelhouse" name="Reelhouse Repository" version="1.0.0" provider-name="Doug">
+  <extension point="xbmc.addon.repository" name="Reelhouse Repository">
+    <!-- Reelhouse skin + Reelhouse Helper (GitHub Pages: Freshy-22/reelhouse-repo) -->
+    <dir>
+      <info compressed="false">https://freshy-22.github.io/reelhouse-repo/addons.xml</info>
+      <checksum>https://freshy-22.github.io/reelhouse-repo/addons.xml.md5</checksum>
+      <datadir zip="true">https://freshy-22.github.io/reelhouse-repo/zips/</datadir>
+    </dir>
+    <!-- TMDb Helper + its Trakt module (copied from repository.jurialmunkey 3.7) -->
+    <dir>
+      <info compressed="false">https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/repo/zips/addons.xml</info>
+      <checksum>https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/repo/zips/addons.xml.md5</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/repo/zips/</datadir>
+    </dir>
+    <dir minversion="20.9.1">
+      <info compressed="false">https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/addons.xml</info>
+      <checksum>https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/addons.xml.md5</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/</datadir>
+    </dir>
+    <dir minversion="21.90.901">
+      <info compressed="false">https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/piers/zips/addons.xml</info>
+      <checksum>https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/piers/zips/addons.xml.md5</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/piers/zips/</datadir>
+    </dir>
+    <!-- Red Light (copied from repository.redwizard 1.2.2, The Red Repo) -->
+    <dir>
+      <info compressed="false">https://repo.redwizard.xyz/redwizardrepo/main/addons.xml</info>
+      <checksum>https://repo.redwizard.xyz/redwizardrepo/main/addons.xml.md5</checksum>
+      <datadir zip="true">https://repo.redwizard.xyz/redwizardrepo/main/</datadir>
+    </dir>
+    <dir minversion="20.9.0" maxversion="21.8.9">
+      <info compressed="false">https://repo.redwizard.xyz/redwizardrepo/21omega/addons.xml</info>
+      <checksum>https://repo.redwizard.xyz/redwizardrepo/21omega/addons.xml.md5</checksum>
+      <datadir zip="true">https://repo.redwizard.xyz/redwizardrepo/21omega/</datadir>
+    </dir>
+    <dir minversion="21.9.0" maxversion="22.8.9">
+      <info compressed="false">https://repo.redwizard.xyz/redwizardrepo/22piers/addons.xml</info>
+      <checksum>https://repo.redwizard.xyz/redwizardrepo/22piers/addons.xml.md5</checksum>
+      <datadir zip="true">https://repo.redwizard.xyz/redwizardrepo/22piers/</datadir>
+    </dir>
+    <dir>
+      <info compressed="false">https://raw.githubusercontent.com/Gujal00/smrzips/master/addons.xml</info>
+      <checksum>https://raw.githubusercontent.com/Gujal00/smrzips/master/addons.xml.md5</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/Gujal00/smrzips/master/zips/</datadir>
+    </dir>
+    <!-- a4kSubtitles (copied from repository.a4kstreaming 1.0.3) -->
+    <dir>
+      <info>https://raw.githubusercontent.com/a4k-openproject/a4kSubtitles/master/packages/addons.xml</info>
+      <checksum>https://raw.githubusercontent.com/a4k-openproject/a4kSubtitles/master/packages/addons.xml.crc</checksum>
+      <datadir>https://github.com/a4k-openproject/a4kSubtitles/archive</datadir>
+      <artdir>https://github.com/a4k-openproject/a4kSubtitles/releases/download/v0.0.13</artdir>
+    </dir>
+    <!-- YouTube, script.trakt and Up Next come from Kodi's own official repository. -->
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Reelhouse skin and Reelhouse Helper, with automatic updates</summary>
+    <description lang="en_GB">Installs and updates the Reelhouse skin and Reelhouse Helper. Also lists the add-ons Reelhouse uses (TMDb Helper, Red Light, a4kSubtitles) from their own sources, so the Reelhouse setup wizard can install them.</description>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+
+<addon id="script.reelhouse.livetv" name="Reelhouse Helper" version="1.4.1" provider-name="Doug">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="default.py"/>
+  <extension point="xbmc.service" library="service.py" start="startup"/>
+  <extension point="xbmc.ui.screensaver" library="screensaver.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Reelhouse helper: Live TV on demand, Audio &amp; Video page, track pickers, thumbs ratings and the Reelhouse screensaver</summary>
+    <description lang="en_GB">Keeps your Live TV (PVR) add-ons switched off until you open Live TV from the Reelhouse sidebar. Also: audio and subtitle track lists for the player, thumbs up / meh / down film ratings sent to Trakt, and a fan-art screensaver with a clock.</description>
+    <news>1.4.1 - Ratings reach Trakt again (TMDb Helper 6.22 moved Trakt into its own add-on). 1.4.0 - Thumbs ratings (Trakt), rating prompt at the credits, Reelhouse screensaver.</news>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+  </extension>
+</addon>
+
+<addon id="skin.reelhouse" version="1.1.27" name="Reelhouse" provider-name="Doug">
+  <requires>
+    <import addon="xbmc.gui" version="5.17.0"/>
+    <import addon="script.reelhouse.livetv" version="1.4.1"/>
+  </requires>
+  <extension point="xbmc.gui.skin" debugging="false">
+    <res width="1920" height="1080" aspect="16:9" default="true" folder="xml"/>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">A fanart-heavy movie and TV skin for TMDb Helper and Trakt</summary>
+    <description lang="en_GB">Reelhouse is a minimal skin built for streaming movies and TV with TMDb Helper and Trakt, plus your own library. Netflix-style rows on a full-screen fanart backdrop, and nothing you don't use.</description>
+    <platform>all</platform>
+    <news>1.1.27 - Installing Reelhouse now also installs Reelhouse Helper; updates arrive from the Reelhouse Repository. 1.1.0 -Streaming on / Networks / Genres buttons that switch the whole page, Hide watched, English-only rows, Anime page, seasonal row, actor pages from the cast row, Rotten Tomatoes on the info line, thumbs ratings (with Reelhouse Helper 1.4), Back shows the player controls, loading reel while a film starts, no TMDb flash, voice search key, skip intro, screensaver.</news>
+    <license>GPL-2.0-or-later (skin), OFL-1.1 (Poppins font)</license>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+</addons>
