@@ -82,7 +82,7 @@
   </extension>
 </addon>
 
-<addon id="skin.reelhouse" version="1.1.41" name="Reelhouse" provider-name="Freshy-22">
+<addon id="skin.reelhouse" version="1.1.42" name="Reelhouse" provider-name="Freshy-22">
   <requires>
     <import addon="xbmc.gui" version="5.17.0"/>
     <import addon="script.reelhouse.livetv" version="1.6.2"/>
@@ -94,7 +94,7 @@
     <summary lang="en_GB">A fanart-heavy movie and TV skin for TMDb Helper and Trakt</summary>
     <description lang="en_GB">Reelhouse is a minimal skin built for streaming movies and TV with TMDb Helper and Trakt, plus your own library. Netflix-style rows on a full-screen fanart backdrop, and nothing you don't use.</description>
     <platform>all</platform>
-    <news>1.1.41 - Home: no repeats between the Popular and Trending rows, Continue Watching and Airing Today rows removed; faster start (about 10 s); every sidebar entry fits on screen; info page Trailer and Watchlist buttons and "Coming" for unreleased films; bigger episode rows with air dates; search: recent searches, clears when you leave, Person matches; Xbox controller buttons; the TV matches each film's frame rate (not trailers; Skin Settings > Picture). 1.1.31 - Game Rentals in the sidebar opens the Reelhouse Arcade app and closes Kodi (needs Reelhouse Helper 1.6.1). 1.1.30 - Live TV is back: 150 free channels in the Reelhouse guide (needs Reelhouse Helper 1.6). 1.1.29 - Creator name is now Freshy-22. 1.1.28 - Setup wizard (Reelhouse Settings > Run setup wizard; opens by itself on a new box). 1.1.27 -Installing Reelhouse now also installs Reelhouse Helper; updates arrive from the Reelhouse Repository. 1.1.0 -Streaming on / Networks / Genres buttons that switch the whole page, Hide watched, English-only rows, Anime page, seasonal row, actor pages from the cast row, Rotten Tomatoes on the info line, thumbs ratings (with Reelhouse Helper 1.4), Back shows the player controls, loading reel while a film starts, no TMDb flash, voice search key, skip intro, screensaver.</news>
+    <news>1.1.42 - The synopsis stays next to the Home trailer while it plays. 1.1.41 - Home: no repeats between the Popular and Trending rows, Continue Watching and Airing Today rows removed; faster start (about 10 s); every sidebar entry fits on screen; info page Trailer and Watchlist buttons and "Coming" for unreleased films; bigger episode rows with air dates; search: recent searches, clears when you leave, Person matches; Xbox controller buttons; the TV matches each film's frame rate (not trailers; Skin Settings > Picture). 1.1.31 - Game Rentals in the sidebar opens the Reelhouse Arcade app and closes Kodi (needs Reelhouse Helper 1.6.1). 1.1.30 - Live TV is back: 150 free channels in the Reelhouse guide (needs Reelhouse Helper 1.6). 1.1.29 - Creator name is now Freshy-22. 1.1.28 - Setup wizard (Reelhouse Settings > Run setup wizard; opens by itself on a new box). 1.1.27 -Installing Reelhouse now also installs Reelhouse Helper; updates arrive from the Reelhouse Repository. 1.1.0 -Streaming on / Networks / Genres buttons that switch the whole page, Hide watched, English-only rows, Anime page, seasonal row, actor pages from the cast row, Rotten Tomatoes on the info line, thumbs ratings (with Reelhouse Helper 1.4), Back shows the player controls, loading reel while a film starts, no TMDb flash, voice search key, skip intro, screensaver.</news>
     <license>GPL-2.0-or-later (skin), OFL-1.1 (Poppins font)</license>
     <assets>
       <icon>resources/icon.png</icon>
